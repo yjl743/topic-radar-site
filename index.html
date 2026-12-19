@@ -1,0 +1,62 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>选题雷达</title><style>
+:root{--bg:#f6f8fa;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#111a2b;--ink:#e5e7eb;--sub:#9ca3af;--line:#1f2a44}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:16px 14px 48px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);
+ padding:12px 14px;margin:-16px -14px 18px;z-index:9}
+header h1{font-size:20px;margin:0;color:var(--accent)}
+header .sub{color:var(--sub);font-size:13px;margin-top:2px}
+.hist{display:inline-block;margin-top:6px;font-size:13px}
+.nav{margin-top:8px;font-size:14px}
+.nav a{margin-right:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+ padding:14px 16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.rank{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;
+ font-size:13px;font-weight:700;padding:1px 8px}
+.fire{color:#ea580c;font-weight:700;margin-left:6px}
+.title{font-size:17px;font-weight:700;line-height:1.45;margin:8px 0 6px}
+.title a{color:var(--ink)}
+.meta{font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;gap:6px 14px;margin:2px 0 6px}
+.badge{background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);
+ border-radius:6px;padding:0 6px;font-weight:600}
+.reason,.angle{font-size:14.5px;margin:4px 0;color:var(--ink)}
+.reason b,.angle b{color:var(--accent)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;
+ padding:12px 16px;margin-top:6px}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+details li{margin:7px 0;font-size:14.5px}
+details li .src{color:var(--sub);font-size:13px}
+a{text-decoration:none;color:var(--accent)}
+.warn{color:#dc2626;font-size:13px}
+footer{color:var(--sub);font-size:12px;text-align:center;margin-top:28px}
+</style></head><body><div class="wrap">
+<header><h1>📡 选题雷达</h1><div class="sub">AI × 一人公司 · 每日精选</div><nav class="nav"><a href="archive.html">🕘 查看历史报告</a></nav></header>
+<div class="card"><span class="rank">1</span><span class="fire">🔥</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1PwyAzyEfa">一人公司先招哪个AI员工？我把10个岗位拆给你看</a></div><div class="meta"><span class="badge">⭐ 96</span><span>🔥 11</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>一人公司AI员工分工，直接命中</div><div class="angle"><b>✂️ 角度：</b>10个AI数字员工岗位拆解与工作说明书</div></div>
+<div class="card"><span class="rank">2</span><span class="fire">🔥</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1oGU5z3Enm">为什么别人用WorkBuddy能跑起“一人公司”，你用着还是个智障聊天框？6分钟看懂Agent Harness底层逻辑！</a></div><div class="meta"><span class="badge">⭐ 92</span><span>🔥 10</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>Agent Harness讲透一人公司差距</div><div class="angle"><b>✂️ 角度：</b>6分钟看懂Agent Harness底层逻辑</div></div>
+<div class="card"><span class="rank">3</span>
+<div class="title"><a href="https://github.com/walidboulanouar/freefall">walidboulanouar/freefall（⭐31267）</a></div><div class="meta"><span class="badge">⭐ 90</span><span>🔥 31267</span><span>🗂 GitHub（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>语音+屏幕agent，一人公司提效神器</div><div class="angle"><b>✂️ 角度：</b>freefall实测：语音操控电脑的agent工作流</div></div>
+<div class="card"><span class="rank">4</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1V9kzzZEW9">工控攻防：端口扫描全是no data黑客却让整座水塔溢水！</a></div><div class="meta"><span class="badge">⭐ 90</span><span>🔥 1283</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>工控攻防真实案例，安全预警强</div><div class="angle"><b>✂️ 角度：</b>端口无响应却致水塔溢水：ICS隐蔽攻击复盘</div></div>
+<div class="card"><span class="rank">5</span>
+<div class="title"><a href="https://github.com/V3sr/chonk.cpp">Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</a></div><div class="meta"><span class="badge">⭐ 88</span><span>🔥 256</span><span>🗂 HN（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>单卡跑95B模型，本地部署变现强</div><div class="angle"><b>✂️ 角度：</b>一张3090跑95B：本地LLM的性价比拐点</div></div>
+<div class="card"><span class="rank">6</span>
+<div class="title"><a href="https://github.com/saadkamal/opensky">saadkamal/opensky（⭐5788）</a></div><div class="meta"><span class="badge">⭐ 88</span><span>🔥 5788</span><span>🗂 GitHub（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>跨平台桌面语音agent，直接可用</div><div class="angle"><b>✂️ 角度：</b>opensky：开源桌面agent，语音控制全平台</div></div>
+<div class="card"><span class="rank">7</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1hCUVzcEVB">我用Claude+Codex做了个能住进去的个人网站！3D雨夜房间+仿macOS桌面+扭蛋机+桌宠，全在浏览器里跑【AI编程】</a></div><div class="meta"><span class="badge">⭐ 88</span><span>🔥 34</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>Claude+Codex做3D个人网站，AI编程爆款</div><div class="angle"><b>✂️ 角度：</b>一人用AI编程做3D个人站的完整拆解</div></div>
+<div class="card"><span class="rank">8</span>
+<div class="title"><a href="https://github.com/anthropics/rattle">Anthropic&#x27;s Rattle Language</a></div><div class="meta"><span class="badge">⭐ 86</span><span>🔥 614</span><span>🗂 HN（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>Anthropic新语言，AI编程前沿话题</div><div class="angle"><b>✂️ 角度：</b>Rattle语言：Anthropic为何自造编程语言</div></div>
+<div class="card"><span class="rank">9</span>
+<div class="title"><a href="https://github.com/lymvista/DeskDive">lymvista/DeskDive（⭐3481）</a></div><div class="meta"><span class="badge">⭐ 86</span><span>🔥 3481</span><span>🗂 GitHub（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>17MB Rust桌面agent，极致轻量</div><div class="angle"><b>✂️ 角度：</b>DeskDive：17MB的桌面agent替代方案</div></div>
+<div class="card"><span class="rank">10</span>
+<div class="title"><a href="https://sspai.com/post/120090">淘宝开店两年多，我开始用 AI 打理自己的生意</a></div><div class="meta"><span class="badge">⭐ 86</span><span>🗂 少数派</span></div><div class="reason"><b>💡 理由：</b>夫妻兼职用AI打理生意，贴合一人公司</div><div class="angle"><b>✂️ 角度：</b>拆解AI在真实小店经营中的具体用法</div></div>
+<details open><summary>🛢 油田工控精选 · 3 条</summary><ul><li><a href="https://www.bilibili.com/video/BV1hDCEzAE7L">GitHub凭什么绑架全世界一亿程序员？从10天写出的Git哈希链，到百亿开源协议战争与AI油田</a> <span class="src">（B站·80）</span></li><li><a href="https://www.bilibili.com/video/BV1NwmdzKEgE">油气田数字孪生演示：井场钻机三维还原、钻头选型对比与地层钻进过程可视</a> <span class="src">（B站·78）</span></li><li><a href="https://www.bilibili.com/video/BV14KCWzBED5">铭微N100/N150/N305/N355工业主板双网六串iTX工控主板多显宽温宽压</a> <span class="src">（B站·66）</span></li></ul></details>
+<details><summary>快览 · 其余 25 条（按排名排序）</summary><ul><li><b>11.</b> <a href="https://www.bilibili.com/video/BV1b1UVzfEht">免费开源的AI视频笔记工具，扔进网课链接一键生成带高清原图截图和精确时间点跳转的结构化笔记</a> <span class="src">（B站·86）</span></li><li><b>12.</b> <a href="https://www.youtube.com/watch?v=gDui2Yjezmo">Jensen&#x27;s worst month just got even worse...</a> <span class="src">（YouTube-Fireship·85·🌏需科学上网）</span></li><li><b>13.</b> <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">Three bugs in Anthropic&#x27;s verified Rattle parser</a> <span class="src">（HN·84）</span></li><li><b>14.</b> <a href="https://www.zhihu.com/question/2117419187467559323">如何评价 Anthropic 公司发布的编程语言 Rattle？</a> <span class="src">（知乎热榜·84）</span></li><li><b>15.</b> <a href="https://www.youtube.com/watch?v=kQf7sUyjQ_o">OpenAI just crashed Anthropic&#x27;s trillion-dollar party...</a> <span class="src">（YouTube-Fireship·83·🌏需科学上网）</span></li><li><b>16.</b> <a href="https://openai.com/index/introducing-gpt-live-1-2/">GPT‑Live‑1.2 with full-duplex video</a> <span class="src">（HN·82）</span></li><li><b>17.</b> <a href="https://github.com/doorlessai/explainer-video">doorlessai/explainer-video（⭐3680）</a> <span class="src">（GitHub·82·🌏需科学上网）</span></li><li><b>18.</b> <a href="https://www.bilibili.com/video/BV1ejU5zBEp1">Codex 只拿来写代码？我的满血配置就这 8 样</a> <span class="src">（B站·82）</span></li><li><b>19.</b> <a href="https://www.youtube.com/watch?v=JQ9DVTD6fGw">The company that guards your secrets just lost its own...</a> <span class="src">（YouTube-Fireship·81·🌏需科学上网）</span></li><li><b>20.</b> <a href="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key">Redis confirms GitHub breach: Hijacked accounts hit signing key</a> <span class="src">（HN·80）</span></li><li><b>21.</b> <a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/">Run Gemma 4 faster on desktop with new LiteRT accelerators</a> <span class="src">（HN·80）</span></li><li><b>22.</b> <a href="https://www.ifanr.com/1701933?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">2026 年度单词：AI 时代，我们更需要「能动性」</a> <span class="src">（爱范儿·80）</span></li><li><b>23.</b> <a href="https://www.bilibili.com/video/BV1pqUvzyEf7">不会写代码，也能让 AI 帮你干活？4 个概念 + 日常办公用法 + 1 个进阶例子</a> <span class="src">（B站·80）</span></li><li><b>24.</b> <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a> <span class="src">（HN·78）</span></li><li><b>25.</b> <a href="https://github.com/51bodila/all-uncensored-ai">51bodila/all-uncensored-ai（⭐7989）</a> <span class="src">（GitHub·78·🌏需科学上网）</span></li><li><b>26.</b> <a href="https://www.ifanr.com/1702586?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">AI 助理帮我们做了很多，但让我们更自由了吗？｜2026 明日产品榜单年度对话</a> <span class="src">（爱范儿·78）</span></li><li><b>27.</b> <a href="https://www.appinn.com/immich-3-4-3-rce-security-update/">自建相册 Immich 紧急安全更新：上传图片可能触发远程代码执行漏洞</a> <span class="src">（小众软件·78）</span></li><li><b>28.</b> <a href="https://www.bilibili.com/video/BV1B3UqzgEWo">我试图用AI逃避现实</a> <span class="src">（B站·78）</span></li><li><b>29.</b> <a href="https://immich.app/blog/v4.0.0-release">Immich v4.0</a> <span class="src">（HN·76）</span></li><li><b>30.</b> <a href="https://www.zhihu.com/question/2117404292034343238">如何评价Gemini Helium(氦)？</a> <span class="src">（知乎热榜·76）</span></li><li><b>31.</b> <a href="https://www.appinn.com/immich/">Immich v4 发布，开源、高性能自托管相册，GitHub 收获 122k 星</a> <span class="src">（小众软件·76）</span></li><li><b>32.</b> <a href="https://www.bilibili.com/video/BV18yUVz8EEz">World扩展自由热加载 v0.1.0：常驻1个工具位，按需挂载、空闲自动回收，零改内核</a> <span class="src">（B站·76）</span></li><li><b>33.</b> <a href="https://www.bilibili.com/video/BV1EqmRzpEAi">宏集新品 | PanoStudio Atlas</a> <span class="src">（B站·76）</span></li><li><b>34.</b> <a href="https://www.cockroachlabs.com/blog/source-code-protection/">New versions of CockroachDB are going to be closed source</a> <span class="src">（HN·74）</span></li><li><b>35.</b> <a href="https://www.ifanr.com/1702691?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线</a> <span class="src">（爱范儿·74）</span></li></ul></details>
+<details><summary>⚠️ 抓取失败的源</summary><ul><li class="warn">YouTube-AIExplained: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UC_HhOkzorAO4_rRsTiiHZ_w</li><li class="warn">YouTube-RealPars: 503 Server Error: Service Unavailable for url: https://www.youtube.com/feeds/videos.xml?channel_id=UCUKKQwBQZczpYzETkZNxi-w</li></ul></details>
+<footer>选题雷达 · 每日 08:30 自动更新 · GitHub Pages</footer></div></body></html>
