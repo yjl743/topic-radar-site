@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>选题雷达</title><style>
+:root{--bg:#f6f8fa;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#111a2b;--ink:#e5e7eb;--sub:#9ca3af;--line:#1f2a44}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:16px 14px 48px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);
+ padding:12px 14px;margin:-16px -14px 18px;z-index:9}
+header h1{font-size:20px;margin:0;color:var(--accent)}
+header .sub{color:var(--sub);font-size:13px;margin-top:2px}
+.hist{display:inline-block;margin-top:6px;font-size:13px}
+.nav{margin-top:8px;font-size:14px}
+.nav a{margin-right:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+ padding:14px 16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.rank{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;
+ font-size:13px;font-weight:700;padding:1px 8px}
+.fire{color:#ea580c;font-weight:700;margin-left:6px}
+.title{font-size:17px;font-weight:700;line-height:1.45;margin:8px 0 6px}
+.title a{color:var(--ink)}
+.meta{font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;gap:6px 14px;margin:2px 0 6px}
+.badge{background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);
+ border-radius:6px;padding:0 6px;font-weight:600}
+.reason,.angle{font-size:14.5px;margin:4px 0;color:var(--ink)}
+.reason b,.angle b{color:var(--accent)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;
+ padding:12px 16px;margin-top:6px}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+details li{margin:7px 0;font-size:14.5px}
+details li .src{color:var(--sub);font-size:13px}
+a{text-decoration:none;color:var(--accent)}
+.warn{color:#dc2626;font-size:13px}
+footer{color:var(--sub);font-size:12px;text-align:center;margin-top:28px}
+</style></head><body><div class="wrap">
+<header><h1>📡 选题雷达</h1><div class="sub">2026-12-10 期 · AI × 一人公司</div><nav class="nav"><a href="../index.html">← 最新一期</a><a href="../archive.html">🕘 全部历史</a></nav></header>
+<div class="card"><span class="rank">1</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1V9kzzZEW9">工控攻防：端口扫描全是no data黑客却让整座水塔溢水！</a></div><div class="meta"><span class="badge">⭐ 90</span><span>🔥 1157</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>工控攻防实战故事，ICS安全高价值</div><div class="angle"><b>✂️ 角度：</b>水塔溢水攻防复盘：工控安全盲区</div></div>
+<div class="card"><span class="rank">2</span>
+<div class="title"><a href="https://www.youtube.com/watch?v=_uakNjlJ718">Did AI just crack the 49 year old math that secures the internet?</a></div><div class="meta"><span class="badge">⭐ 90</span><span>🗂 YouTube-Fireship（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>AI破解密码学，安全+AI交叉</div><div class="angle"><b>✂️ 角度：</b>AI能否攻破互联网加密</div></div>
+<div class="card"><span class="rank">3</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1MKkQzJEuP">【油田巡检实景渲染】宇树As2-W轮足机器狗如何跑通油气场站自主巡检？</a></div><div class="meta"><span class="badge">⭐ 88</span><span>🔥 139</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>机器狗油田巡检，智能油田前沿</div><div class="angle"><b>✂️ 角度：</b>轮足机器狗如何跑通油田自主巡检</div></div>
+<div class="card"><span class="rank">4</span>
+<div class="title"><a href="https://www.youtube.com/watch?v=UiZvk0CbId4">Anthropic&#x27;s mathematician is hiding his work from OpenAI...</a></div><div class="meta"><span class="badge">⭐ 87</span><span>🗂 YouTube-Fireship（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>AI编程agent动态，技术人关注</div><div class="angle"><b>✂️ 角度：</b>给coding agent加设计画布</div></div>
+<div class="card"><span class="rank">5</span>
+<div class="title"><a href="https://github.com/wrong-nebula/sculta">wrong-nebula/sculta（⭐16819）</a></div><div class="meta"><span class="badge">⭐ 86</span><span>🔥 16819</span><span>🗂 GitHub（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>给AI agent的3D引擎，独立开发新工具</div><div class="angle"><b>✂️ 角度：</b>agent做3D建模的纯Rust方案</div></div>
+<div class="card"><span class="rank">6</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1MjCEz4EEa">【中配】1小时对谈：Kent Beck 揭秘 AI 辅助开发背后的心理陷阱</a></div><div class="meta"><span class="badge">⭐ 85</span><span>🔥 1</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>Kent Beck谈AI开发心理陷阱，稀缺深度</div><div class="angle"><b>✂️ 角度：</b>AI辅助开发的心理陷阱与应对</div></div>
+<div class="card"><span class="rank">7</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1ygsi6BEnx">河南油田采油二厂杜坡油田单井上使用的由山东创新石油技术有限公司生产的互联网永磁智能抽油机。</a></div><div class="meta"><span class="badge">⭐ 85</span><span>🔥 705</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>智能抽油机实拍，油田数字化热点</div><div class="angle"><b>✂️ 角度：</b>互联网永磁智能抽油机如何精准平衡</div></div>
+<div class="card"><span class="rank">8</span>
+<div class="title"><a href="https://www.youtube.com/watch?v=jB7dhzsucMs">I tried Amazon&#x27;s new open-weight model... can it beat China?</a></div><div class="meta"><span class="badge">⭐ 85</span><span>🗂 YouTube-Fireship（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>亚马逊开源模型对比，AI趋势</div><div class="angle"><b>✂️ 角度：</b>开源模型中美对比实测</div></div>
+<div class="card"><span class="rank">9</span>
+<div class="title"><a href="https://github.com/openai/mcpfs">openai/mcpfs（⭐3647）</a></div><div class="meta"><span class="badge">⭐ 84</span><span>🔥 3647</span><span>🗂 GitHub（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>OpenAI官方MCP文件系统工具，agent工作流刚需</div><div class="angle"><b>✂️ 角度：</b>MCP文件系统工具接入实战</div></div>
+<div class="card"><span class="rank">10</span>
+<div class="title"><a href="https://github.com/ibelick/skills">ibelick/skills（⭐2950）</a></div><div class="meta"><span class="badge">⭐ 82</span><span>🔥 2950</span><span>🗂 GitHub（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>agent技能合集，一人公司效率工具</div><div class="angle"><b>✂️ 角度：</b>用agent技能库放大个人产能</div></div>
+<details open><summary>🛢 油田工控精选 · 3 条</summary><ul><li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06">Siemens Industrial Edge</a> <span class="src">（CISA工控公告·70）</span></li><li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09">Siemens Mendix Runtime</a> <span class="src">（CISA工控公告·68）</span></li><li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07">Siemens Industrial Edge Management Pro/Virtual</a> <span class="src">（CISA工控公告·68）</span></li></ul></details>
+<details><summary>快览 · 其余 25 条（按排名排序）</summary><ul><li><b>11.</b> <a href="https://www.appinn.com/strata-0-2-29/">Strata 0.2.29 发布，只需 6G 显存，本地跑 Qwen4-35B-A3B 模型</a> <span class="src">（小众软件·82）</span></li><li><b>12.</b> <a href="https://www.bilibili.com/video/BV1M5CEzZEEk">我们删掉了所有界面，然后重新发明了看板</a> <span class="src">（B站·82）</span></li><li><b>13.</b> <a href="https://www.bilibili.com/video/BV1TjCEz4Ej2">中宏人寿AI Coding流水线和安全左移实践</a> <span class="src">（B站·82）</span></li><li><b>14.</b> <a href="https://github.com/RitOnchain/awesome-claude-trading">RitOnchain/awesome-claude-trading（⭐4131）</a> <span class="src">（GitHub·80·🌏需科学上网）</span></li><li><b>15.</b> <a href="https://www.ifanr.com/1700060?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」</a> <span class="src">（爱范儿·80）</span></li><li><b>16.</b> <a href="https://www.appinn.com/ffmpeg-rce-2612/">FFmpeg 漏洞让远程攻击具象化：点一下语音，运行了计算器｜已修复</a> <span class="src">（小众软件·80）</span></li><li><b>17.</b> <a href="https://www.bilibili.com/video/BV12JCEzWETX">AI 改坏代码怎么办？AiCode Git 提交与回退教程</a> <span class="src">（B站·80）</span></li><li><b>18.</b> <a href="https://www.bilibili.com/video/BV1kbCEz7E3v">中配+原声·四款工具实测，按任务选才对</a> <span class="src">（B站·80）</span></li><li><b>19.</b> <a href="https://www.youtube.com/watch?v=ICptdNWO4S0">PHP&#x27;s biggest defender just rebuilt his life&#x27;s work in Rust...</a> <span class="src">（YouTube-Fireship·80·🌏需科学上网）</span></li><li><b>20.</b> <a href="https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/">Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall</a> <span class="src">（HN·78）</span></li><li><b>21.</b> <a href="https://github.com/51bodila/quant-trading-math">51bodila/quant-trading-math（⭐2196）</a> <span class="src">（GitHub·78·🌏需科学上网）</span></li><li><b>22.</b> <a href="https://sspai.com/post/117393">一日一技｜借 ESP8266 实现 NAS 远程开机</a> <span class="src">（少数派·78）</span></li><li><b>23.</b> <a href="https://www.appinn.com/chrome-post-quantum-signature-update/">密码学安全警告发布前 11 天，Google 就已紧急更换 Chrome 的签名算法</a> <span class="src">（小众软件·78）</span></li><li><b>24.</b> <a href="https://www.bilibili.com/video/BV13QCEzYEa5">[独立游戏-开发日志] #1:人和AI</a> <span class="src">（B站·78）</span></li><li><b>25.</b> <a href="https://www.youtube.com/watch?v=i-VtVBPPCek">FactoryTalk Optix 2   Build Multi Screen HMI Applications</a> <span class="src">（YouTube-RealPars·77·🌏需科学上网）</span></li><li><b>26.</b> <a href="https://www.fortiguard.com/psirt/FG-IR-26-290">Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)</a> <span class="src">（HN·76）</span></li><li><b>27.</b> <a href="https://www.bilibili.com/video/BV14BC7zpEGG">WinCC8.2独立开发饼图(环形图)用于动态分析数据展示,中间踩了几次雷最终基本达成效果</a> <span class="src">（B站·76）</span></li><li><b>28.</b> <a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html">科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI</a> <span class="src">（阮一峰周刊·75）</span></li><li><b>29.</b> <a href="https://www.ifanr.com/1699994?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">以前买 Mac 交「苹果税」，现在买 Mac 避「AI 税」</a> <span class="src">（爱范儿·75）</span></li><li><b>30.</b> <a href="https://www.bilibili.com/video/BV1T7CEzdE1S">推荐几本篇幅很薄，但内容分量极厚的Agent书籍</a> <span class="src">（B站·75）</span></li><li><b>31.</b> <a href="https://www.bilibili.com/video/BV1cesv6PEAf">案例实拍：泰科 T2000 × RightGate 网关。 网关对主机信号做智能解析与协议转换，打通异构设备到监测平台的接入链路，消防数据实时可视化。</a> <span class="src">（B站·75）</span></li><li><b>32.</b> <a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW">Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation</a> <span class="src">（HN·74）</span></li><li><b>33.</b> <a href="https://hyperknot.com/blog/github-sponsors-fee-bug/">GitHub Sponsors took a $1k fee on a $1k donation</a> <span class="src">（HN·72）</span></li><li><b>34.</b> <a href="https://github.com/xikhar/pixelcore">xikhar/pixelcore（⭐2360）</a> <span class="src">（GitHub·72·🌏需科学上网）</span></li><li><b>35.</b> <a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a> <span class="src">（阮一峰周刊·72）</span></li></ul></details>
+<footer>选题雷达 · 每日 08:30 自动更新 · GitHub Pages</footer></div></body></html>

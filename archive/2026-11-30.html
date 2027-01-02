@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>选题雷达</title><style>
+:root{--bg:#f6f8fa;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#111a2b;--ink:#e5e7eb;--sub:#9ca3af;--line:#1f2a44}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:16px 14px 48px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);
+ padding:12px 14px;margin:-16px -14px 18px;z-index:9}
+header h1{font-size:20px;margin:0;color:var(--accent)}
+header .sub{color:var(--sub);font-size:13px;margin-top:2px}
+.hist{display:inline-block;margin-top:6px;font-size:13px}
+.nav{margin-top:8px;font-size:14px}
+.nav a{margin-right:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+ padding:14px 16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.rank{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;
+ font-size:13px;font-weight:700;padding:1px 8px}
+.fire{color:#ea580c;font-weight:700;margin-left:6px}
+.title{font-size:17px;font-weight:700;line-height:1.45;margin:8px 0 6px}
+.title a{color:var(--ink)}
+.meta{font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;gap:6px 14px;margin:2px 0 6px}
+.badge{background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);
+ border-radius:6px;padding:0 6px;font-weight:600}
+.reason,.angle{font-size:14.5px;margin:4px 0;color:var(--ink)}
+.reason b,.angle b{color:var(--accent)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;
+ padding:12px 16px;margin-top:6px}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+details li{margin:7px 0;font-size:14.5px}
+details li .src{color:var(--sub);font-size:13px}
+a{text-decoration:none;color:var(--accent)}
+.warn{color:#dc2626;font-size:13px}
+footer{color:var(--sub);font-size:12px;text-align:center;margin-top:28px}
+</style></head><body><div class="wrap">
+<header><h1>📡 选题雷达</h1><div class="sub">2026-11-30 期 · AI × 一人公司</div><nav class="nav"><a href="../index.html">← 最新一期</a><a href="../archive.html">🕘 全部历史</a></nav></header>
+<div class="card"><span class="rank">1</span><span class="fire">🔥</span>
+<div class="title"><a href="https://www.youtube.com/watch?v=nVI3CknqgFU">Ignition SCADA 2: Connecting PLCs Using OPC UA</a></div><div class="meta"><span class="badge">⭐ 100</span><span>🗂 YouTube-RealPars（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>Ignition连PLC用OPC UA，工控刚需</div><div class="angle"><b>✂️ 角度：</b>OPC UA打通SCADA与PLC实操</div></div>
+<div class="card"><span class="rank">2</span>
+<div class="title"><a href="https://www.youtube.com/watch?v=Jatwf_XOncE">17 million lines of AI slop just cracked a 167-year-old math problem...</a></div><div class="meta"><span class="badge">⭐ 93</span><span>🗂 YouTube-Fireship（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>AI代码解数学难题，AI编程话题性强</div><div class="angle"><b>✂️ 角度：</b>AI slop如何意外攻克难题的故事</div></div>
+<div class="card"><span class="rank">3</span>
+<div class="title"><a href="https://github.com/nexu-io/opengame">nexu-io/opengame（⭐3878）</a></div><div class="meta"><span class="badge">⭐ 92</span><span>🔥 3878</span><span>🗂 GitHub（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>AI做游戏变现，超级个体爆款</div><div class="angle"><b>✂️ 角度：</b>用agent做出首款10万美元游戏</div></div>
+<div class="card"><span class="rank">4</span><span class="fire">🔥</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1jR1DzqEUJ">一人公司开始前，先完成这4件“非业务”琐事</a></div><div class="meta"><span class="badge">⭐ 92</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>一人公司非业务琐事，稀缺且实用</div><div class="angle"><b>✂️ 角度：</b>开一人公司前必办的4件琐事清单</div></div>
+<div class="card"><span class="rank">5</span>
+<div class="title"><a href="https://github.com/EL4CTEO/fast-anything">EL4CTEO/fast-anything（⭐4999）</a></div><div class="meta"><span class="badge">⭐ 90</span><span>🔥 4999</span><span>🗂 GitHub（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>用agent只重写慢的5%，AI编程正题</div><div class="angle"><b>✂️ 角度：</b>别重写全部，用agent优化热点函数</div></div>
+<div class="card"><span class="rank">6</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1S41DzdECu">租房/签外包合同怕踩坑？我用 AI 做了个「合同条款一键排雷工具」</a></div><div class="meta"><span class="badge">⭐ 90</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>独立开发+AI工具+踩坑故事，爆款相</div><div class="angle"><b>✂️ 角度：</b>我如何用AI做出合同排雷工具并变现</div></div>
+<div class="card"><span class="rank">7</span><span class="fire">🔥</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1Zb1SzvEF8">玩转SnapVue第三集：医院里，只有他一个人</a></div><div class="meta"><span class="badge">⭐ 90</span><span>🔥 5</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>一人运维+SCADA远程专家，故事性强</div><div class="angle"><b>✂️ 角度：</b>一个人运维全院设备：SCADA远程专家</div></div>
+<div class="card"><span class="rank">8</span>
+<div class="title"><a href="https://kudmitry.com/articles/self-hosted-software-development-factory/">Self-hosted software development factory</a></div><div class="meta"><span class="badge">⭐ 88</span><span>🔥 165</span><span>🗂 HN</span></div><div class="reason"><b>💡 理由：</b>自托管开发工厂，agent工作流正题</div><div class="angle"><b>✂️ 角度：</b>用agent搭自托管开发流水线实操</div></div>
+<div class="card"><span class="rank">9</span>
+<div class="title"><a href="https://www.zhihu.com/question/2109395585832858299">网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？</a></div><div class="meta"><span class="badge">⭐ 88</span><span>🔥 343 万热度</span><span>🗂 知乎热榜</span></div><div class="reason"><b>💡 理由：</b>RSA被AI攻破传闻，安全+AI热点</div><div class="angle"><b>✂️ 角度：</b>辟谣RSA攻破传闻，讲清真相</div></div>
+<div class="card"><span class="rank">10</span>
+<div class="title"><a href="https://www.ifanr.com/1696529?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">Claude 连生图模型都没有，为什么能做出史上最牛 PPT</a></div><div class="meta"><span class="badge">⭐ 88</span><span>🗂 爱范儿</span></div><div class="reason"><b>💡 理由：</b>vibe coding做PPT，AI编程变现强案例</div><div class="angle"><b>✂️ 角度：</b>拆解Claude生成PPT的工作流与提示词</div></div>
+<details open><summary>🛢 油田工控精选 · 3 条</summary><ul><li><a href="https://www.bilibili.com/video/BV1ygsi6BEnx">河南油田采油二厂杜坡油田单井上使用的由山东创新石油技术有限公司生产的互联网永磁智能抽油机。</a> <span class="src">（B站·85）</span></li><li><a href="https://www.bilibili.com/video/BV1gK1QzFEt4">力控元海直播云课堂——《SCADA数据可视篇：从 SCADA 采集到可视化驾驶舱全链路解密》</a> <span class="src">（B站·76）</span></li><li><a href="https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02">Schneider Electric EcoStruxure Power Build Rapsody software</a> <span class="src">（CISA工控公告·74）</span></li></ul></details>
+<details><summary>快览 · 其余 25 条（按排名排序）</summary><ul><li><b>11.</b> <a href="https://www.bilibili.com/video/BV18b1DzsE5p">AI 推理强度别乱选！思考等级开最高反而出错？ChatGPT / Claude / Gemini 档位区别与选档原则</a> <span class="src">（B站·88）</span></li><li><b>12.</b> <a href="https://www.youtube.com/watch?v=jP9yjEDlc4k">Opus just lost to the last company you&#x27;d expect...</a> <span class="src">（YouTube-Fireship·87·🌏需科学上网）</span></li><li><b>13.</b> <a href="https://github.com/INK-Q/agy-fast">INK-Q/agy-fast（⭐2817）</a> <span class="src">（GitHub·86·🌏需科学上网）</span></li><li><b>14.</b> <a href="https://sspai.com/post/119669">从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？</a> <span class="src">（少数派·86）</span></li><li><b>15.</b> <a href="https://www.bilibili.com/video/BV1n41Qz1Edx">【全52集】一人公司智能体项目搭建全教学解析！目前B站最全最细WorkBuddy漫剧制作保姆级教程！一个视频搞懂WorkBuddy全套工作流+实战技巧（附资料）</a> <span class="src">（B站·86）</span></li><li><b>16.</b> <a href="https://github.com/iamajmeena/neonclipping">iamajmeena/neonclipping（⭐3109）</a> <span class="src">（GitHub·85·🌏需科学上网）</span></li><li><b>17.</b> <a href="https://www.youtube.com/watch?v=rMaMe32qQkA">If you’ve deployed anything since 2015, I have bad news...</a> <span class="src">（YouTube-Fireship·85·🌏需科学上网）</span></li><li><b>18.</b> <a href="https://www.bilibili.com/video/BV1M81DzREDd">【2027Agent独立开发】零基础学AI Agent，从产品到变现！涵盖LangGraph/多工具调用/MCP架构，一次带你打通全栈闭环，存下吧很难找全的！</a> <span class="src">（B站·84）</span></li><li><b>19.</b> <a href="https://www.youtube.com/watch?v=_6fD0tFMtV0">Sensor vs Transducer vs Transmitter</a> <span class="src">（YouTube-RealPars·83·🌏需科学上网）</span></li><li><b>20.</b> <a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate">Claude and I found a dwarf planet candidate</a> <span class="src">（HN·82）</span></li><li><b>21.</b> <a href="https://www.appinn.com/srtquicklook/">SRTQuickLook – 让 macOS 按空格预览 7 种字幕文件，但安装后请立即卸载！</a> <span class="src">（小众软件·82）</span></li><li><b>22.</b> <a href="https://www.bing.com/ck/a?!&amp;&amp;p=9e3fb3b16802b449cbb32d9c1a11e4a682066534e7e23830c10b66940c07699cJmltdHM9MTc5NTk5NjgwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=36627272-2dd2-6288-0aa3-6a532c1863ef&amp;u=a1aHR0cHM6Ly96aHVhbmxhbi56aGlodS5jb20vcC8yMDU4MjI1MTkzMTYwNTUzMjQ2&amp;ntb=1">AI 编程工具排名 2026：8 款主流横评（国产 + 海外实测）</a> <span class="src">（必应·82）</span></li><li><b>23.</b> <a href="https://www.youtube.com/watch?v=Y-CdNxalkKM">Industrial Sensor Types and How to Pick the Right One</a> <span class="src">（YouTube-RealPars·81·🌏需科学上网）</span></li><li><b>24.</b> <a href="https://bencane.com/posts/2026-11-25-failover-often/">If you want failover to work well, use it often</a> <span class="src">（HN·80）</span></li><li><b>25.</b> <a href="https://www.ifanr.com/1696167?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」</a> <span class="src">（爱范儿·80）</span></li><li><b>26.</b> <a href="https://www.appinn.com/open-source-roundup-20261128/">10 款热门开源项目｜旧手机当控制面板，Mac 刘海变文件架</a> <span class="src">（小众软件·80）</span></li><li><b>27.</b> <a href="https://www.bilibili.com/video/BV1f81QzkEyb">【12月】一人公司项目搭建！目前B站最全WorkBuddy完整安装教学及保姆级教程，一个视频搞懂WorkBuddy完整工作流+实战技巧！（附资料）</a> <span class="src">（B站·80）</span></li><li><b>28.</b> <a href="https://www.youtube.com/watch?v=sPGzM3ktJVE">The wild world of tech in 2027...</a> <span class="src">（YouTube-Fireship·80·🌏需科学上网）</span></li><li><b>29.</b> <a href="https://twitter.com/AndrewCurran_/status/2127127873802911864">Anthropic has made a major breakthrough in theoretical cryptanalysis</a> <span class="src">（HN·78）</span></li><li><b>30.</b> <a href="https://www.appinn.com/strata-0-2-23/">Strata 0.2.23：本地运行新模型 Inkling-2-Mini，性能比肩 Qwen3.8-27B，最低 4GB 显存</a> <span class="src">（小众软件·78）</span></li><li><b>31.</b> <a href="https://www.expressvpn.com/research/2billion-credentials-exposed">Nearly 2B credentials exposed in a publicly accessible database</a> <span class="src">（HN·75）</span></li><li><b>32.</b> <a href="https://www.appinn.com/nodewarden-update-1/">NodeWarden – 不用服务器，在 Cloudflare 上免费自建密码管理器【续】</a> <span class="src">（小众软件·75）</span></li><li><b>33.</b> <a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">Why I can&#x27;t sell you a €1 email inbox</a> <span class="src">（HN·72）</span></li><li><b>34.</b> <a href="https://github.com/gary23w/f-ck_data_brokers">gary23w/f-ck_data_brokers（⭐2547）</a> <span class="src">（GitHub·72·🌏需科学上网）</span></li><li><b>35.</b> <a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a> <span class="src">（阮一峰周刊·72）</span></li></ul></details>
+<footer>选题雷达 · 每日 08:30 自动更新 · GitHub Pages</footer></div></body></html>

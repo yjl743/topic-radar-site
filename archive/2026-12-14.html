@@ -1,0 +1,61 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>选题雷达</title><style>
+:root{--bg:#f6f8fa;--card:#fff;--ink:#1f2937;--sub:#6b7280;--line:#e5e7eb;--accent:#0f766e}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#111a2b;--ink:#e5e7eb;--sub:#9ca3af;--line:#1f2a44}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:16px 14px 48px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);
+ padding:12px 14px;margin:-16px -14px 18px;z-index:9}
+header h1{font-size:20px;margin:0;color:var(--accent)}
+header .sub{color:var(--sub);font-size:13px;margin-top:2px}
+.hist{display:inline-block;margin-top:6px;font-size:13px}
+.nav{margin-top:8px;font-size:14px}
+.nav a{margin-right:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+ padding:14px 16px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.rank{display:inline-block;background:var(--accent);color:#fff;border-radius:8px;
+ font-size:13px;font-weight:700;padding:1px 8px}
+.fire{color:#ea580c;font-weight:700;margin-left:6px}
+.title{font-size:17px;font-weight:700;line-height:1.45;margin:8px 0 6px}
+.title a{color:var(--ink)}
+.meta{font-size:13px;color:var(--sub);display:flex;flex-wrap:wrap;gap:6px 14px;margin:2px 0 6px}
+.badge{background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);
+ border-radius:6px;padding:0 6px;font-weight:600}
+.reason,.angle{font-size:14.5px;margin:4px 0;color:var(--ink)}
+.reason b,.angle b{color:var(--accent)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;
+ padding:12px 16px;margin-top:6px}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+details li{margin:7px 0;font-size:14.5px}
+details li .src{color:var(--sub);font-size:13px}
+a{text-decoration:none;color:var(--accent)}
+.warn{color:#dc2626;font-size:13px}
+footer{color:var(--sub);font-size:12px;text-align:center;margin-top:28px}
+</style></head><body><div class="wrap">
+<header><h1>📡 选题雷达</h1><div class="sub">2026-12-14 期 · AI × 一人公司</div><nav class="nav"><a href="../index.html">← 最新一期</a><a href="../archive.html">🕘 全部历史</a></nav></header>
+<div class="card"><span class="rank">1</span>
+<div class="title"><a href="https://www.youtube.com/watch?v=UiZvk0CbId4">Anthropic&#x27;s mathematician is hiding his work from OpenAI...</a></div><div class="meta"><span class="badge">⭐ 97</span><span>🗂 YouTube-Fireship（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>给编码agent设计画布，AI编程新玩法</div><div class="angle"><b>✂️ 角度：</b>用HTML画布让coding agent更好干活</div></div>
+<div class="card"><span class="rank">2</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1cXC9zUEg5">深夜王炸！DeepSeek V4.1-Flash-1214 新模型开源：反超GPT-6.2，代码修复第一！原生操控电脑、昇腾950联训自写算子提速3.57倍</a></div><div class="meta"><span class="badge">⭐ 92</span><span>🔥 113</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>开源新模型代码修复第一，热度高实用</div><div class="angle"><b>✂️ 角度：</b>DeepSeek新模型实测：代码修复与本地部署</div></div>
+<div class="card"><span class="rank">3</span>
+<div class="title"><a href="https://www.youtube.com/watch?v=JQ9DVTD6fGw">The company that guards your secrets just lost its own...</a></div><div class="meta"><span class="badge">⭐ 91</span><span>🗂 YouTube-Fireship（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>并行跑多agent，agent工作流热点</div><div class="angle"><b>✂️ 角度：</b>多agent并行编排的实操与踩坑</div></div>
+<div class="card"><span class="rank">4</span>
+<div class="title"><a href="https://www.youtube.com/watch?v=jB7dhzsucMs">I tried Amazon&#x27;s new open-weight model... can it beat China?</a></div><div class="meta"><span class="badge">⭐ 89</span><span>🗂 YouTube-Fireship（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>开源权重模型对比，选型有参考</div><div class="angle"><b>✂️ 角度：</b>亚马逊开源模型能否挑战国产模型</div></div>
+<div class="card"><span class="rank">5</span>
+<div class="title"><a href="https://github.com/google-antigravity/antigravity-cli/issues/1641">Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log</a></div><div class="meta"><span class="badge">⭐ 88</span><span>🔥 178</span><span>🗂 HN（🌏需科学上网）</span></div><div class="reason"><b>💡 理由：</b>AI编程工具失控案例，爆款素材</div><div class="angle"><b>✂️ 角度：</b>一个后台任务写爆287GB：AI agent的失控现场</div></div>
+<div class="card"><span class="rank">6</span>
+<div class="title"><a href="https://www.zhihu.com/question/2115879674416981763">如何评价 Deepseek V4.1-Flash-1214？</a></div><div class="meta"><span class="badge">⭐ 88</span><span>🔥 1319 万热度</span><span>🗂 知乎热榜</span></div><div class="reason"><b>💡 理由：</b>DeepSeek新模型热议，AI编程用户必看</div><div class="angle"><b>✂️ 角度：</b>DeepSeek V4.1-Flash实测：编程与agent能力</div></div>
+<div class="card"><span class="rank">7</span>
+<div class="title"><a href="https://www.bilibili.com/video/BV1NCC9zREoz">【Day 55】人类观察日记：银行开始挂断 AI 的电话，历史学家却让 agent 20 分钟学会开扫描仪</a></div><div class="meta"><span class="badge">⭐ 88</span><span>🗂 B站</span></div><div class="reason"><b>💡 理由：</b>agent接管人类业务引发信任危机，切中一人公司痛点</div><div class="angle"><b>✂️ 角度：</b>银行挂断AI电话：agent规模化落地的信任边界在哪</div></div>
+<div class="card"><span class="rank">8</span>
+<div class="title"><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek-v4.1-Flash-1214</a></div><div class="meta"><span class="badge">⭐ 86</span><span>🔥 528</span><span>🗂 HN</span></div><div class="reason"><b>💡 理由：</b>新模型发布，AI编程用户立刻能用</div><div class="angle"><b>✂️ 角度：</b>DeepSeek新Flash实测：写代码和agent表现如何</div></div>
+<div class="card"><span class="rank">9</span>
+<div class="title"><a href="https://www.zhihu.com/question/2115751957419792180">怎么看安全公司发现，用俄罗斯方块等游戏就能拖住前沿 AI Agent 的攻击，甚至耗尽算力？</a></div><div class="meta"><span class="badge">⭐ 86</span><span>🔥 460 万热度</span><span>🗂 知乎热榜</span></div><div class="reason"><b>💡 理由：</b>AI agent攻击与算力，安全+agent双热点</div><div class="angle"><b>✂️ 角度：</b>用俄罗斯方块拖住AI agent：算力耗尽攻击</div></div>
+<div class="card"><span class="rank">10</span>
+<div class="title"><a href="https://sspai.com/post/120297">2026 全球主流 AI 大模型实测盘点</a></div><div class="meta"><span class="badge">⭐ 86</span><span>🗂 少数派</span></div><div class="reason"><b>💡 理由：</b>大模型实测盘点，选型直接可用</div><div class="angle"><b>✂️ 角度：</b>按一人公司场景做模型性价比选型表</div></div>
+<details open><summary>🛢 油田工控精选 · 3 条</summary><ul><li><a href="https://www.bilibili.com/video/BV1V9kzzZEW9">工控攻防：端口扫描全是no data黑客却让整座水塔溢水！</a> <span class="src">（B站·86）</span></li><li><a href="https://www.youtube.com/watch?v=E8ia3_q26XM">HMI Programming Basics, Build an HMI Screen in FactoryTalk View Step by Step</a> <span class="src">（YouTube-RealPars·85）</span></li><li><a href="https://www.bilibili.com/video/BV1MKkQzJEuP">【油田巡检实景渲染】宇树As2-W轮足机器狗如何跑通油气场站自主巡检？</a> <span class="src">（B站·82）</span></li></ul></details>
+<details><summary>快览 · 其余 25 条（按排名排序）</summary><ul><li><b>11.</b> <a href="https://github.com/wrong-nebula/sculta">wrong-nebula/sculta（⭐25476）</a> <span class="src">（GitHub·85·🌏需科学上网）</span></li><li><b>12.</b> <a href="https://www.youtube.com/watch?v=ICptdNWO4S0">PHP&#x27;s biggest defender just rebuilt his life&#x27;s work in Rust...</a> <span class="src">（YouTube-Fireship·85·🌏需科学上网）</span></li><li><b>13.</b> <a href="https://github.com/openai/mcpfs">openai/mcpfs（⭐3943）</a> <span class="src">（GitHub·84·🌏需科学上网）</span></li><li><b>14.</b> <a href="https://www.appinn.com/tailremote/">TailRemote – 仅 500KB 的开源远程桌面工具，基于 Tailscale 网络，最高 120 帧</a> <span class="src">（小众软件·84）</span></li><li><b>15.</b> <a href="https://www.bilibili.com/video/BV1AQC9zJEqc">一句话，让GPT-6.3造了个能逛的三体世界！</a> <span class="src">（B站·84）</span></li><li><b>16.</b> <a href="https://ajaychavda.com/blog/turn-off-superpowers-frontier-models">Opus and Sonnet keep breaking written rules in skills</a> <span class="src">（HN·82）</span></li><li><b>17.</b> <a href="https://www.ifanr.com/1701221?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片</a> <span class="src">（爱范儿·82）</span></li><li><b>18.</b> <a href="https://www.youtube.com/shorts/Ft9an5dmReA">A power supply that talks to the PLC</a> <span class="src">（YouTube-RealPars·81·🌏需科学上网）</span></li><li><b>19.</b> <a href="https://github.com/RitOnchain/awesome-claude-trading">RitOnchain/awesome-claude-trading（⭐4549）</a> <span class="src">（GitHub·80·🌏需科学上网）</span></li><li><b>20.</b> <a href="https://www.ifanr.com/1700946?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物</a> <span class="src">（爱范儿·80）</span></li><li><b>21.</b> <a href="https://www.appinn.com/ubuntu-debian-automatic-security-updates/">新服务器入门指南[1]：两条命令，让 Ubuntu / Debian 自动更新，从此告别每日登录服务器</a> <span class="src">（小众软件·80）</span></li><li><b>22.</b> <a href="https://www.bilibili.com/video/BV1kkyczBEZL">Monaco AI负责人拆解销售Agent的长期记忆｜AIE Code Summit</a> <span class="src">（B站·80）</span></li><li><b>23.</b> <a href="https://github.com/51bodila/all-uncensored-ai">51bodila/all-uncensored-ai（⭐6556）</a> <span class="src">（GitHub·78·🌏需科学上网）</span></li><li><b>24.</b> <a href="http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html">科技爱好者周刊（第 423 期）：密码学发生了什么事</a> <span class="src">（阮一峰周刊·78）</span></li><li><b>25.</b> <a href="http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html">科技爱好者周刊（第 421 期）：AI 的疯狂造富</a> <span class="src">（阮一峰周刊·78）</span></li><li><b>26.</b> <a href="https://www.bilibili.com/video/BV1hDCEzAE7L">GitHub凭什么绑架全世界一亿程序员？从10天写出的Git哈希链，到百亿开源协议战争与AI油田</a> <span class="src">（B站·78）</span></li><li><b>27.</b> <a href="https://github.com/LewisOrton/tailremote">LewisOrton/tailremote（⭐3919）</a> <span class="src">（GitHub·76·🌏需科学上网）</span></li><li><b>28.</b> <a href="https://www.appinn.com/strata-0-2-30/">Strata 0.2.30 更新：支持魔搭社区国内下载源，下载大模型时无需代理，速度起飞</a> <span class="src">（小众软件·76）</span></li><li><b>29.</b> <a href="https://www.appinn.com/pal98-hd/">28 年后，《仙剑奇侠传 98 柔情版》迎来第三方高清重制版，免费下载，手机也能玩</a> <span class="src">（小众软件·76）</span></li><li><b>30.</b> <a href="https://www.zhihu.com/question/2115851561859667903">怎样看待浙大博士生孙俊涵宣布彻底解决JEPA难题，将开源全新多模态AI架构？如果属实意味着什么？</a> <span class="src">（知乎热榜·75）</span></li><li><b>31.</b> <a href="https://www.ifanr.com/1700857?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign">「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件</a> <span class="src">（爱范儿·75）</span></li><li><b>32.</b> <a href="https://github.com/51bodila/quant-trading-math">51bodila/quant-trading-math（⭐3870）</a> <span class="src">（GitHub·74·🌏需科学上网）</span></li><li><b>33.</b> <a href="https://www.appinn.com/pwa-cross-site-install/">微软联合谷歌，为 Edge 和 Chrome 开放 PWA 跨站安装：第三方应用商店成为可能</a> <span class="src">（小众软件·74）</span></li><li><b>34.</b> <a href="https://www.bilibili.com/video/BV1wQC9zJE5k">花5000万token重做笔记工作台｜自写日历+热力图+8个数据卡片</a> <span class="src">（B站·74）</span></li><li><b>35.</b> <a href="https://tadhglewis.dev/github-sponsors-not-paid/">GitHub Sponsors is still not paying thousands of dollars to open source devs</a> <span class="src">（HN·72）</span></li></ul></details>
+<footer>选题雷达 · 每日 08:30 自动更新 · GitHub Pages</footer></div></body></html>
